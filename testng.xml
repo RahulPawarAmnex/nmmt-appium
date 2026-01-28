@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="NMMT Suite">
+  <listeners>
+        <listener class-name="utils.ExtentListener"/>
+    </listeners> 
+
+  <test name="Login Scenario">
+    <classes>
+       <class name="tests.LoginTests"/>
+       <class name="tests.HomeSmokeTests"/>
+       <class name="tests.HomeTileNavigationTests"/>
+       <class name="tests.BottomNavTests"/>
+    </classes>
+  </test>
+
+</suite>

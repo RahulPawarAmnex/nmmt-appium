@@ -1,0 +1,15 @@
+D:\AntiG_Project\nmmt-appium\src\test\java\base\BaseTest.java
+D:\AntiG_Project\nmmt-appium\src\test\java\pages\HomePage.java
+D:\AntiG_Project\nmmt-appium\src\test\java\pages\LoginPage.java
+D:\AntiG_Project\nmmt-appium\src\test\java\pages\OtpPage.java
+D:\AntiG_Project\nmmt-appium\src\test\java\pages\PermissionPage.java
+D:\AntiG_Project\nmmt-appium\src\test\java\tests\BottomNavTests.java
+D:\AntiG_Project\nmmt-appium\src\test\java\tests\HomeSmokeTests.java
+D:\AntiG_Project\nmmt-appium\src\test\java\tests\HomeTileNavigationTests.java
+D:\AntiG_Project\nmmt-appium\src\test\java\tests\LoginTests.java
+D:\AntiG_Project\nmmt-appium\src\test\java\utils\AppActions.java
+D:\AntiG_Project\nmmt-appium\src\test\java\utils\ExtentListener.java
+D:\AntiG_Project\nmmt-appium\src\test\java\utils\ExtentManager.java
+D:\AntiG_Project\nmmt-appium\src\test\java\utils\ExtentTestManager.java
+D:\AntiG_Project\nmmt-appium\src\test\java\utils\TestData.java
+D:\AntiG_Project\nmmt-appium\src\test\java\utils\WaitUtils.java

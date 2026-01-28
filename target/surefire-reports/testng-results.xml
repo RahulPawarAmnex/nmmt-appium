@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="5" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-28T15:17:50 IST" name="NMMT Suite" finished-at="2026-01-28T15:18:51 IST" duration-ms="61235">
+    <groups>
+    </groups>
+    <test started-at="2026-01-28T15:17:50 IST" name="Login Scenario" finished-at="2026-01-28T15:18:51 IST" duration-ms="61235">
+      <class name="tests.LoginTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTests@536f2a7e]" started-at="2026-01-28T15:17:50 IST" name="setUp" finished-at="2026-01-28T15:17:57 IST" duration-ms="7343" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="beforeEach()[pri:0, instance:tests.LoginTests@536f2a7e]" started-at="2026-01-28T15:17:57 IST" name="beforeEach" finished-at="2026-01-28T15:18:00 IST" duration-ms="2813" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeEach -->
+        <test-method signature="validLogin_shouldGoToHome()[pri:100, instance:tests.LoginTests@536f2a7e]" started-at="2026-01-28T15:18:00 IST" name="validLogin_shouldGoToHome" finished-at="2026-01-28T15:18:12 IST" duration-ms="11804" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLogin_shouldGoToHome -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTests@536f2a7e]" started-at="2026-01-28T15:18:12 IST" name="tearDown" finished-at="2026-01-28T15:18:15 IST" duration-ms="3345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTests -->
+      <class name="tests.HomeSmokeTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HomeSmokeTests@6c4906d3]" started-at="2026-01-28T15:18:15 IST" name="setUp" finished-at="2026-01-28T15:18:20 IST" duration-ms="4740" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="home_shouldShowMainSections()[pri:200, instance:tests.HomeSmokeTests@6c4906d3]" started-at="2026-01-28T15:18:20 IST" name="home_shouldShowMainSections" finished-at="2026-01-28T15:18:22 IST" duration-ms="1559" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- home_shouldShowMainSections -->
+        <test-method signature="home_shouldShowEmptyStates_whenNoData()[pri:201, instance:tests.HomeSmokeTests@6c4906d3]" started-at="2026-01-28T15:18:22 IST" name="home_shouldShowEmptyStates_whenNoData" finished-at="2026-01-28T15:18:22 IST" duration-ms="149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- home_shouldShowEmptyStates_whenNoData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomeSmokeTests@6c4906d3]" started-at="2026-01-28T15:18:22 IST" name="tearDown" finished-at="2026-01-28T15:18:23 IST" duration-ms="878" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.HomeSmokeTests -->
+      <class name="tests.BottomNavTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.BottomNavTests@71075444]" started-at="2026-01-28T15:18:45 IST" name="setUp" finished-at="2026-01-28T15:18:48 IST" duration-ms="3661" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="bottomNav_shouldSwitchTabs_andReturnHome()[pri:220, instance:tests.BottomNavTests@71075444]" started-at="2026-01-28T15:18:48 IST" name="bottomNav_shouldSwitchTabs_andReturnHome" finished-at="2026-01-28T15:18:50 IST" duration-ms="2041" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Home not visible expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Home not visible expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.BottomNavTests.bottomNav_shouldSwitchTabs_andReturnHome(BottomNavTests.java:13)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bottomNav_shouldSwitchTabs_andReturnHome -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.BottomNavTests@71075444]" started-at="2026-01-28T15:18:51 IST" name="tearDown" finished-at="2026-01-28T15:18:51 IST" duration-ms="589" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.BottomNavTests -->
+      <class name="tests.HomeTileNavigationTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HomeTileNavigationTests@65987993]" started-at="2026-01-28T15:18:23 IST" name="setUp" finished-at="2026-01-28T15:18:26 IST" duration-ms="3296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="quickticket_shouldOpen_andBackToHome()[pri:210, instance:tests.HomeTileNavigationTests@65987993]" started-at="2026-01-28T15:18:26 IST" name="quickticket_shouldOpen_andBackToHome" finished-at="2026-01-28T15:18:30 IST" duration-ms="3691" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quickticket_shouldOpen_andBackToHome -->
+        <test-method signature="nearbyattraction_shouldOpen_andBackToHome()[pri:212, instance:tests.HomeTileNavigationTests@65987993]" started-at="2026-01-28T15:18:30 IST" name="nearbyattraction_shouldOpen_andBackToHome" finished-at="2026-01-28T15:18:37 IST" duration-ms="7003" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- nearbyattraction_shouldOpen_andBackToHome -->
+        <test-method signature="favoriteRoutes_viewAll_shouldOpen_andBackToHome()[pri:213, instance:tests.HomeTileNavigationTests@65987993]" started-at="2026-01-28T15:18:37 IST" name="favoriteRoutes_viewAll_shouldOpen_andBackToHome" finished-at="2026-01-28T15:18:43 IST" duration-ms="6522" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Not returned to Home after View All expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Not returned to Home after View All expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.HomeTileNavigationTests.favoriteRoutes_viewAll_shouldOpen_andBackToHome(HomeTileNavigationTests.java:56)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- favoriteRoutes_viewAll_shouldOpen_andBackToHome -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomeTileNavigationTests@65987993]" started-at="2026-01-28T15:18:44 IST" name="tearDown" finished-at="2026-01-28T15:18:45 IST" duration-ms="533" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.HomeTileNavigationTests -->
+    </test> <!-- Login Scenario -->
+  </suite> <!-- NMMT Suite -->
+</testng-results>

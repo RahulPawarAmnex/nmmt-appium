@@ -1,0 +1,5 @@
+# Created at 2026-01-28T15:17:49.634
+Boot Manifest-JAR contains absolute paths in classpath 'D:\AntiG_Project\nmmt-appium\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
