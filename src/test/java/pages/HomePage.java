@@ -43,8 +43,7 @@ public class HomePage {
 
     // Tiles
     private final By quickTicketTile = AppiumBy.accessibilityId("Quick Ticket");
-    private final By planJourneyTile = AppiumBy.androidUIAutomator(
-            "new UiSelector().descriptionContains(\"Plan Journey\")");
+    private final By planJourneyTile = AppiumBy.accessibilityId("Plan Journey");
     private final By nearbyAttractionTile = AppiumBy.accessibilityId("Near by Attraction");
 
     // Bottom nav (based on your screenshot)
