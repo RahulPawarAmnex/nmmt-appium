@@ -6,7 +6,7 @@
 
   <test name="Login Scenario">
     <classes>
-       <class name="tests.LoginTests"/>
+       <class name="tests.LoginTests"/> 
        <class name="tests.HomeSmokeTests"/>
        <class name="tests.HomeTileNavigationTests"/>
        <class name="tests.BottomNavTests"/>

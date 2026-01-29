@@ -55,7 +55,7 @@ public class HomeTileNavigationTests extends BaseTest {
 
         home.tapViewAll();
         sleep(3000);
-        driver.navigate().back();
+        // driver.navigate().back();
 
         Assert.assertTrue(home.isVisible(), "Not returned to Home after View All");
     }
