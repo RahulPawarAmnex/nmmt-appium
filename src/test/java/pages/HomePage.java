@@ -8,15 +8,6 @@ public class HomePage {
 
     private final AndroidDriver driver;
 
-    // ✅ Home screen locator
-    private final By homeMarker = AppiumBy.xpath(
-            "//android.widget.FrameLayout[@resource-id='android:id/content']/android.widget.FrameLayout/android.view.View/android.view.View/android.view.View/android.view.View/android.view.View[3]");
-
-    // Optional logout locators (only if you have logout)
-    private final By menuBtn = AppiumBy.accessibilityId("More");
-    private final By logoutBtn = AppiumBy.accessibilityId("Logout");
-    private final By logoutConfirmBtn = AppiumBy.accessibilityId("Yes");
-
     private final By greetingText = AppiumBy.androidUIAutomator(
             "new UiSelector().descriptionStartsWith(\"Good\")"); // Good Afternoon/Good Morning
     // Username (primary validation)
@@ -43,8 +34,7 @@ public class HomePage {
 
     // Tiles
     private final By quickTicketTile = AppiumBy.accessibilityId("Quick Ticket");
-    private final By planJourneyTile = AppiumBy.androidUIAutomator(
-            "new UiSelector().descriptionContains(\"Plan Journey\")");
+    private final By planJourneyTile = AppiumBy.accessibilityId("Plan Journey");
     private final By nearbyAttractionTile = AppiumBy.accessibilityId("Near by Attraction");
 
     // Bottom nav (based on your screenshot)
@@ -59,11 +49,7 @@ public class HomePage {
     }
 
     public boolean isVisible() {
-        try {
-            return driver.findElement(homeMarker).isDisplayed();
-        } catch (Exception e) {
-            return false;
-        }
+        return isGreetingVisible() || isDisplayed(quickTicketTile) || isDisplayed(navHome);
     }
 
     public boolean isGreetingVisible() {
@@ -113,18 +99,22 @@ public class HomePage {
 
     // bottom nav actions
     public void goHomeTab() {
+        utils.WaitUtils.waitUntilClickable(driver, navHome, 10);
         driver.findElement(navHome).click();
     }
 
     public void goMyTicketTab() {
+        utils.WaitUtils.waitUntilClickable(driver, navMyTicket, 10);
         driver.findElement(navMyTicket).click();
     }
 
     public void goMyPassTab() {
+        utils.WaitUtils.waitUntilClickable(driver, navMyPass, 10);
         driver.findElement(navMyPass).click();
     }
 
     public void goMoreTab() {
+        utils.WaitUtils.waitUntilClickable(driver, navMore, 10);
         driver.findElement(navMore).click();
     }
 
@@ -134,18 +124,6 @@ public class HomePage {
             return driver.findElement(by).isDisplayed();
         } catch (Exception e) {
             return false;
-        }
-    }
-
-    /** Optional: if you don't have logout, this will safely do nothing. */
-    public void tryLogout() {
-        try {
-            driver.findElement(menuBtn).click();
-            Thread.sleep(500);
-            driver.findElement(logoutBtn).click();
-            Thread.sleep(800);
-            driver.findElement(logoutConfirmBtn).click();
-        } catch (Exception ignored) {
         }
     }
 }
