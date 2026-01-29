@@ -9,6 +9,7 @@ import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import pages.HomePage;
 import pages.LoginPage;
+import pages.MorePage;
 import utils.TestData;
 import java.io.File;
 import org.apache.commons.io.FileUtils;
@@ -38,7 +39,8 @@ public class BaseTest {
         options.setCapability("adbExecTimeout", 60000);
 
         driver = new AndroidDriver(new URL(TestData.APPIUM_SERVER_URL), options);
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(2));
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        Thread.sleep(5000); // Allow app to fully load
     }
 
     public String takeScreenshot(String testMethodName) {
@@ -82,7 +84,7 @@ public class BaseTest {
 
         // If you have Home after noReset -> try logout (recommended if available)
         if (home.isVisible()) {
-            home.tryLogout(); // if logout not available, it will just do nothing
+            new MorePage(driver).logout(); // Use MorePage for logout
         }
 
         // Fallback: back a few times to reach login
@@ -93,6 +95,43 @@ public class BaseTest {
                 driver.navigate().back();
             } catch (Exception ignored) {
             }
+        }
+    }
+
+    protected void loginIfNeeded() {
+        LoginPage login = new LoginPage(driver);
+        HomePage home = new HomePage(driver);
+
+        // 1. If we are on Home already, just return
+        if (home.isVisible())
+            return;
+
+        // 2. Try to go back a few times if we are stuck in a sub-page
+        for (int i = 0; i < 3; i++) {
+            if (home.isVisible() || login.isVisible())
+                break;
+            try {
+                driver.navigate().back();
+                Thread.sleep(1000);
+            } catch (Exception ignored) {
+            }
+        }
+
+        // 3. If still not visible, maybe app is closed/hidden, try to activate it
+        if (!home.isVisible() && !login.isVisible()) {
+            try {
+                driver.activateApp("nmmt.commuter.com"); // Re-activate if closed
+                Thread.sleep(3000);
+            } catch (Exception ignored) {
+            }
+        }
+
+        // 4. Check again and login if needed
+        if (home.isVisible())
+            return;
+
+        if (login.isVisible()) {
+            login.login(TestData.VALID_USER, TestData.VALID_PASSWORD);
         }
     }
 

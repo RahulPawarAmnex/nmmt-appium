@@ -28,6 +28,15 @@ public class HomeSmokeTests extends BaseTest {
         Assert.assertTrue(home.isVisible(), "Home screen not visible");
 
         // as per your screenshot
+        // Debug: Print page source if not visible
+        if (!home.isVisible()) {
+            System.out.println("DEBUG: Home not visible. Page Source:");
+            System.out.println(driver.getPageSource());
+        }
+
+        Assert.assertTrue(home.isVisible(), "Home screen not visible");
+
+        // as per your screenshot
         Assert.assertTrue(home.isScheduledTicketEmptyVisible(), "Scheduled Ticket empty state not visible");
         Assert.assertTrue(home.isFavoriteRoutesEmptyVisible(), "Favorite Routes empty state not visible");
     }

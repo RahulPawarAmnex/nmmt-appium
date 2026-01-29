@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Login Scenario</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>5/2/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>7/2/0</td>
 </tr><tr>
-<td>Started on:</td><td>Wed Jan 28 15:17:50 IST 2026</td>
+<td>Started on:</td><td>Thu Jan 29 17:17:47 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>61 seconds (61235 ms)</td>
+<tr><td>Total time:</td><td>206 seconds (206120 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,16 +76,16 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='tests.HomeTileNavigationTests.favoriteRoutes_viewAll_shouldOpen_andBackToHome()'><b>favoriteRoutes_viewAll_shouldOpen_andBackToHome</b><br>Test class: tests.HomeTileNavigationTests</td>
-<td><div><pre>java.lang.AssertionError: Not returned to Home after View All expected [true] but found [false]
-	at tests.HomeTileNavigationTests.favoriteRoutes_viewAll_shouldOpen_andBackToHome(HomeTileNavigationTests.java:56)
+<td title='tests.LogoutTests.logout_shouldRedirectToLogin()'><b>logout_shouldRedirectToLogin</b><br>Test class: tests.LogoutTests</td>
+<td><div><pre>java.lang.AssertionError: Not redirected to Login screen after logout expected [true] but found [false]
+	at tests.LogoutTests.logout_shouldRedirectToLogin(LogoutTests.java:32)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1015659282", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1015659282'><pre>java.lang.AssertionError: Not returned to Home after View All expected [true] but found [false]
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2048888303", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2048888303'><pre>java.lang.AssertionError: Not redirected to Login screen after logout expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1578)
 	at org.testng.Assert.assertTrue(Assert.java:57)
-	at tests.HomeTileNavigationTests.favoriteRoutes_viewAll_shouldOpen_andBackToHome(HomeTileNavigationTests.java:56)
+	at tests.LogoutTests.logout_shouldRedirectToLogin(LogoutTests.java:32)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -119,19 +119,34 @@ function toggleAllBoxes() {
 	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
 	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
 </pre></div></td>
-<td>6</td>
-<td>tests.HomeTileNavigationTests@65987993</td></tr>
+<td>43</td>
+<td>tests.LogoutTests@5745ca0e</td></tr>
 <tr>
 <td title='tests.BottomNavTests.bottomNav_shouldSwitchTabs_andReturnHome()'><b>bottomNav_shouldSwitchTabs_andReturnHome</b><br>Test class: tests.BottomNavTests</td>
-<td><div><pre>java.lang.AssertionError: Home not visible expected [true] but found [false]
-	at tests.BottomNavTests.bottomNav_shouldSwitchTabs_andReturnHome(BottomNavTests.java:13)
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: AppiumBy.accessibilityId: My Ticket (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.16&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:adbExecTimeout: 60000, appium:app: C:\Users\rahul.pawar\Downlo..., appium:appActivity: nmmt.commuter.com.MainActivity, appium:appPackage: nmmt.commuter.com, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000, app: C:\Users\rahul.pawar\Downlo..., automationName: UiAutomator2, deviceName: Android Emulator, newCommandTimeout: 300, noReset: true, platformName: ANDROID, udid: emulator-5554, uiautomator2ServerLaunchTimeout: 60000}, appium:deviceApiLevel: 33, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 300, appium:noReset: true, appium:pixelRatio: 2.625, appium:platformVersion: 13, appium:statBarHeight: 128, appium:takesScreenshot: true, appium:udid: emulator-5554, appium:uiautomator2ServerLaunchTimeout: 60000, appium:viewportRect: {height: 2272, left: 0, top: 128, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 1999dd7d-c2ec-499b-a089-e1833dc1d087
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at utils.WaitUtils.waitUntilClickable(WaitUtils.java:36)
+	at pages.HomePage.goMyTicketTab(HomePage.java:107)
+	at tests.BottomNavTests.bottomNav_shouldSwitchTabs_andReturnHome(BottomNavTests.java:20)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace653880197", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace653880197'><pre>java.lang.AssertionError: Home not visible expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at tests.BottomNavTests.bottomNav_shouldSwitchTabs_andReturnHome(BottomNavTests.java:13)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace794949943", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace794949943'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: AppiumBy.accessibilityId: My Ticket (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.16&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:adbExecTimeout: 60000, appium:app: C:\Users\rahul.pawar\Downlo..., appium:appActivity: nmmt.commuter.com.MainActivity, appium:appPackage: nmmt.commuter.com, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000, app: C:\Users\rahul.pawar\Downlo..., automationName: UiAutomator2, deviceName: Android Emulator, newCommandTimeout: 300, noReset: true, platformName: ANDROID, udid: emulator-5554, uiautomator2ServerLaunchTimeout: 60000}, appium:deviceApiLevel: 33, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 300, appium:noReset: true, appium:pixelRatio: 2.625, appium:platformVersion: 13, appium:statBarHeight: 128, appium:takesScreenshot: true, appium:udid: emulator-5554, appium:uiautomator2ServerLaunchTimeout: 60000, appium:viewportRect: {height: 2272, left: 0, top: 128, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 1999dd7d-c2ec-499b-a089-e1833dc1d087
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at utils.WaitUtils.waitUntilClickable(WaitUtils.java:36)
+	at pages.HomePage.goMyTicketTab(HomePage.java:107)
+	at tests.BottomNavTests.bottomNav_shouldSwitchTabs_andReturnHome(BottomNavTests.java:20)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -165,8 +180,8 @@ function toggleAllBoxes() {
 	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
 	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
 </pre></div></td>
-<td>2</td>
-<td>tests.BottomNavTests@71075444</td></tr>
+<td>30</td>
+<td>tests.BottomNavTests@5f8e8a9d</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
@@ -177,30 +192,40 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='tests.HomeSmokeTests.home_shouldShowMainSections()'><b>home_shouldShowMainSections</b><br>Test class: tests.HomeSmokeTests</td>
+<td title='tests.HomeTileNavigationTests.planJourney_shouldOpen_andBackToHome()'><b>planJourney_shouldOpen_andBackToHome</b><br>Test class: tests.HomeTileNavigationTests</td>
 <td></td>
-<td>1</td>
-<td>tests.HomeSmokeTests@6c4906d3</td></tr>
+<td>4</td>
+<td>tests.HomeTileNavigationTests@2ab4bc72</td></tr>
 <tr>
-<td title='tests.HomeTileNavigationTests.nearbyattraction_shouldOpen_andBackToHome()'><b>nearbyattraction_shouldOpen_andBackToHome</b><br>Test class: tests.HomeTileNavigationTests</td>
+<td title='tests.HomeTileNavigationTests.favoriteRoutes_viewAll_shouldOpen_andBackToHome()'><b>favoriteRoutes_viewAll_shouldOpen_andBackToHome</b><br>Test class: tests.HomeTileNavigationTests</td>
 <td></td>
-<td>7</td>
-<td>tests.HomeTileNavigationTests@65987993</td></tr>
+<td>26</td>
+<td>tests.HomeTileNavigationTests@2ab4bc72</td></tr>
 <tr>
 <td title='tests.LoginTests.validLogin_shouldGoToHome()'><b>validLogin_shouldGoToHome</b><br>Test class: tests.LoginTests</td>
 <td></td>
-<td>11</td>
-<td>tests.LoginTests@536f2a7e</td></tr>
+<td>9</td>
+<td>tests.LoginTests@5965d37</td></tr>
+<tr>
+<td title='tests.HomeTileNavigationTests.nearbyattraction_shouldOpen_andBackToHome()'><b>nearbyattraction_shouldOpen_andBackToHome</b><br>Test class: tests.HomeTileNavigationTests</td>
+<td></td>
+<td>4</td>
+<td>tests.HomeTileNavigationTests@2ab4bc72</td></tr>
+<tr>
+<td title='tests.HomeTileNavigationTests.quickticket_shouldOpen_andBackToHome()'><b>quickticket_shouldOpen_andBackToHome</b><br>Test class: tests.HomeTileNavigationTests</td>
+<td></td>
+<td>4</td>
+<td>tests.HomeTileNavigationTests@2ab4bc72</td></tr>
 <tr>
 <td title='tests.HomeSmokeTests.home_shouldShowEmptyStates_whenNoData()'><b>home_shouldShowEmptyStates_whenNoData</b><br>Test class: tests.HomeSmokeTests</td>
 <td></td>
 <td>0</td>
-<td>tests.HomeSmokeTests@6c4906d3</td></tr>
+<td>tests.HomeSmokeTests@3de8f619</td></tr>
 <tr>
-<td title='tests.HomeTileNavigationTests.quickticket_shouldOpen_andBackToHome()'><b>quickticket_shouldOpen_andBackToHome</b><br>Test class: tests.HomeTileNavigationTests</td>
+<td title='tests.HomeSmokeTests.home_shouldShowMainSections()'><b>home_shouldShowMainSections</b><br>Test class: tests.HomeSmokeTests</td>
 <td></td>
-<td>3</td>
-<td>tests.HomeTileNavigationTests@65987993</td></tr>
+<td>1</td>
+<td>tests.HomeSmokeTests@3de8f619</td></tr>
 </table><p>
 </body>
 </html>

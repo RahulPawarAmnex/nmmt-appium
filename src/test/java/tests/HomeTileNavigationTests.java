@@ -7,13 +7,18 @@ import pages.HomePage;
 
 public class HomeTileNavigationTests extends BaseTest {
 
+    @org.testng.annotations.BeforeMethod
+    public void ensureLogin() {
+        loginIfNeeded();
+    }
+
     @Test(priority = 210)
     public void quickticket_shouldOpen_andBackToHome() {
         HomePage home = new HomePage(driver);
         Assert.assertTrue(home.isVisible(), "Home not visible");
 
         home.openQuickTicket();
-        sleep(1500);
+        sleep(3000);
         driver.navigate().back();
 
         Assert.assertTrue(home.isVisible(), "Not returned to Home after Quick Link");
@@ -25,7 +30,7 @@ public class HomeTileNavigationTests extends BaseTest {
         Assert.assertTrue(home.isVisible(), "Home not visible");
 
         home.openPlanJourney();
-        sleep(1500);
+        sleep(3000);
         driver.navigate().back();
 
         Assert.assertTrue(home.isVisible(), "Not returned to Home after Trip Journey");
@@ -37,7 +42,7 @@ public class HomeTileNavigationTests extends BaseTest {
         Assert.assertTrue(home.isVisible(), "Home not visible");
 
         home.openNearbyAttraction();
-        sleep(1500);
+        sleep(3000);
         driver.navigate().back();
 
         Assert.assertTrue(home.isVisible(), "Not returned to Home after Nearby Attraction");
@@ -49,7 +54,7 @@ public class HomeTileNavigationTests extends BaseTest {
         Assert.assertTrue(home.isVisible(), "Home not visible");
 
         home.tapViewAll();
-        sleep(1500);
+        sleep(3000);
         driver.navigate().back();
 
         Assert.assertTrue(home.isVisible(), "Not returned to Home after View All");

@@ -7,6 +7,11 @@ import pages.HomePage;
 
 public class BottomNavTests extends BaseTest {
 
+    @org.testng.annotations.BeforeMethod
+    public void ensureLogin() {
+        loginIfNeeded();
+    }
+
     @Test(priority = 220)
     public void bottomNav_shouldSwitchTabs_andReturnHome() {
         HomePage home = new HomePage(driver);

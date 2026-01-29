@@ -8,18 +8,20 @@
     <classes>
       <class name="tests.BottomNavTests">
         <methods>
+          <include name="ensureLogin"/>
           <include name="setUp"/>
           <include name="tearDown"/>
           <include name="bottomNav_shouldSwitchTabs_andReturnHome"/>
         </methods>
       </class> <!-- tests.BottomNavTests -->
-      <class name="tests.HomeTileNavigationTests">
+      <class name="tests.LogoutTests">
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
-          <include name="favoriteRoutes_viewAll_shouldOpen_andBackToHome"/>
+          <include name="logout_shouldRedirectToLogin"/>
+          <include name="ensureLoggedIn"/>
         </methods>
-      </class> <!-- tests.HomeTileNavigationTests -->
+      </class> <!-- tests.LogoutTests -->
     </classes>
   </test> <!-- Login Scenario(failed) -->
 </suite> <!-- Failed suite [NMMT Suite] -->

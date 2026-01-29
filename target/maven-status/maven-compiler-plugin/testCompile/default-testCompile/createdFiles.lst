@@ -1,5 +1,6 @@
 pages\OtpPage.class
 tests\BottomNavTests.class
+pages\MorePage.class
 pages\LoginPage.class
 pages\HomePage.class
 tests\HomeSmokeTests.class
@@ -11,5 +12,6 @@ utils\ExtentTestManager.class
 pages\PermissionPage.class
 utils\TestData.class
 utils\AppActions.class
+tests\LogoutTests.class
 utils\ExtentManager.class
 utils\ExtentListener.class

@@ -92,7 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">7 methods, 2 failed,   5 passed</span>
+                    <span class="method-stats">9 methods, 2 failed,   7 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title failed">Failed methods</span>
@@ -108,7 +108,7 @@
                       <br/>
                       <span>
                         <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-NMMT_Suite" title="tests.HomeTileNavigationTests" class="method navigator-link" hash-for-method="favoriteRoutes_viewAll_shouldOpen_andBackToHome">favoriteRoutes_viewAll_shouldOpen_andBackToHome</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-NMMT_Suite" title="tests.LogoutTests" class="method navigator-link" hash-for-method="logout_shouldRedirectToLogin">logout_shouldRedirectToLogin</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content failed suite-NMMT_Suite -->
@@ -122,6 +122,11 @@
                     <div class="method-list-content passed suite-NMMT_Suite">
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NMMT_Suite" title="tests.HomeTileNavigationTests" class="method navigator-link" hash-for-method="favoriteRoutes_viewAll_shouldOpen_andBackToHome">favoriteRoutes_viewAll_shouldOpen_andBackToHome</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-NMMT_Suite" title="tests.HomeSmokeTests" class="method navigator-link" hash-for-method="home_shouldShowEmptyStates_whenNoData">home_shouldShowEmptyStates_whenNoData</a> <!-- method navigator-link -->
                       </span>
                       <br/>
@@ -133,6 +138,11 @@
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-NMMT_Suite" title="tests.HomeTileNavigationTests" class="method navigator-link" hash-for-method="nearbyattraction_shouldOpen_andBackToHome">nearbyattraction_shouldOpen_andBackToHome</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NMMT_Suite" title="tests.HomeTileNavigationTests" class="method navigator-link" hash-for-method="planJourney_shouldOpen_andBackToHome">planJourney_shouldOpen_andBackToHome</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -168,10 +178,19 @@
                   <a name="bottomNav_shouldSwitchTabs_andReturnHome">
                   </a> <!-- bottomNav_shouldSwitchTabs_andReturnHome -->
                   <span class="method-name">bottomNav_shouldSwitchTabs_andReturnHome</span>
-                  <div class="stack-trace">java.lang.AssertionError: Home not visible expected [true] but found [false]
-	at tests.BottomNavTests.bottomNav_shouldSwitchTabs_andReturnHome(BottomNavTests.java:13)
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: AppiumBy.accessibilityId: My Ticket (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.16&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:adbExecTimeout: 60000, appium:app: C:\Users\rahul.pawar\Downlo..., appium:appActivity: nmmt.commuter.com.MainActivity, appium:appPackage: nmmt.commuter.com, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000, app: C:\Users\rahul.pawar\Downlo..., automationName: UiAutomator2, deviceName: Android Emulator, newCommandTimeout: 300, noReset: true, platformName: ANDROID, udid: emulator-5554, uiautomator2ServerLaunchTimeout: 60000}, appium:deviceApiLevel: 33, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 300, appium:noReset: true, appium:pixelRatio: 2.625, appium:platformVersion: 13, appium:statBarHeight: 128, appium:takesScreenshot: true, appium:udid: emulator-5554, appium:uiautomator2ServerLaunchTimeout: 60000, appium:viewportRect: {height: 2272, left: 0, top: 128, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 1999dd7d-c2ec-499b-a089-e1833dc1d087
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at utils.WaitUtils.waitUntilClickable(WaitUtils.java:36)
+	at pages.HomePage.goMyTicketTab(HomePage.java:107)
+	at tests.BottomNavTests.bottomNav_shouldSwitchTabs_andReturnHome(BottomNavTests.java:20)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 34 stack frames
+... Removed 31 stack frames
 </div> <!-- stack-trace -->
                 </div> <!-- method-content -->
               </div> <!-- method -->
@@ -180,16 +199,16 @@
           <div class="suite-NMMT_Suite-class-failed">
             <div class="main-panel-header rounded-window-top">
               <img src="failed.png"/>
-              <span class="class-name">tests.HomeTileNavigationTests</span>
+              <span class="class-name">tests.LogoutTests</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="favoriteRoutes_viewAll_shouldOpen_andBackToHome">
-                  </a> <!-- favoriteRoutes_viewAll_shouldOpen_andBackToHome -->
-                  <span class="method-name">favoriteRoutes_viewAll_shouldOpen_andBackToHome</span>
-                  <div class="stack-trace">java.lang.AssertionError: Not returned to Home after View All expected [true] but found [false]
-	at tests.HomeTileNavigationTests.favoriteRoutes_viewAll_shouldOpen_andBackToHome(HomeTileNavigationTests.java:56)
+                  <a name="logout_shouldRedirectToLogin">
+                  </a> <!-- logout_shouldRedirectToLogin -->
+                  <span class="method-name">logout_shouldRedirectToLogin</span>
+                  <div class="stack-trace">java.lang.AssertionError: Not redirected to Login screen after logout expected [true] but found [false]
+	at tests.LogoutTests.logout_shouldRedirectToLogin(LogoutTests.java:32)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 ... Removed 34 stack frames
 </div> <!-- stack-trace -->
@@ -200,29 +219,28 @@
           <div class="suite-NMMT_Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
-              <span class="class-name">tests.LoginTests</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="validLogin_shouldGoToHome">
-                  </a> <!-- validLogin_shouldGoToHome -->
-                  <span class="method-name">validLogin_shouldGoToHome</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-NMMT_Suite-class-passed -->
-          <div class="suite-NMMT_Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
               <span class="class-name">tests.HomeTileNavigationTests</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
+                  <a name="favoriteRoutes_viewAll_shouldOpen_andBackToHome">
+                  </a> <!-- favoriteRoutes_viewAll_shouldOpen_andBackToHome -->
+                  <span class="method-name">favoriteRoutes_viewAll_shouldOpen_andBackToHome</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
                   <a name="nearbyattraction_shouldOpen_andBackToHome">
                   </a> <!-- nearbyattraction_shouldOpen_andBackToHome -->
                   <span class="method-name">nearbyattraction_shouldOpen_andBackToHome</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="planJourney_shouldOpen_andBackToHome">
+                  </a> <!-- planJourney_shouldOpen_andBackToHome -->
+                  <span class="method-name">planJourney_shouldOpen_andBackToHome</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
@@ -256,6 +274,21 @@
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-NMMT_Suite-class-passed -->
+          <div class="suite-NMMT_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.LoginTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="validLogin_shouldGoToHome">
+                  </a> <!-- validLogin_shouldGoToHome -->
+                  <span class="method-name">validLogin_shouldGoToHome</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-NMMT_Suite-class-passed -->
         </div> <!-- panel NMMT_Suite -->
         <div panel-name="test-xml-NMMT_Suite" class="panel">
           <div class="main-panel-header rounded-window-top">
@@ -275,6 +308,7 @@
       &lt;class name=&quot;tests.HomeSmokeTests&quot;/&gt;
       &lt;class name=&quot;tests.HomeTileNavigationTests&quot;/&gt;
       &lt;class name=&quot;tests.BottomNavTests&quot;/&gt;
+      &lt;class name=&quot;tests.LogoutTests&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Login Scenario --&gt;
 &lt;/suite&gt; &lt;!-- NMMT Suite --&gt;
@@ -288,7 +322,7 @@
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">Login Scenario (4 classes)</span>
+                <span class="test-name">Login Scenario (5 classes)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -314,40 +348,48 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(7);
+data.addRows(9);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'validLogin_shouldGoToHome')
-data.setCell(0, 2, 'tests.LoginTests')
-data.setCell(0, 3, 11804);
+data.setCell(0, 1, 'logout_shouldRedirectToLogin')
+data.setCell(0, 2, 'tests.LogoutTests')
+data.setCell(0, 3, 43176);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'nearbyattraction_shouldOpen_andBackToHome')
-data.setCell(1, 2, 'tests.HomeTileNavigationTests')
-data.setCell(1, 3, 7003);
+data.setCell(1, 1, 'bottomNav_shouldSwitchTabs_andReturnHome')
+data.setCell(1, 2, 'tests.BottomNavTests')
+data.setCell(1, 3, 30125);
 data.setCell(2, 0, 2)
 data.setCell(2, 1, 'favoriteRoutes_viewAll_shouldOpen_andBackToHome')
 data.setCell(2, 2, 'tests.HomeTileNavigationTests')
-data.setCell(2, 3, 6522);
+data.setCell(2, 3, 26120);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'quickticket_shouldOpen_andBackToHome')
-data.setCell(3, 2, 'tests.HomeTileNavigationTests')
-data.setCell(3, 3, 3691);
+data.setCell(3, 1, 'validLogin_shouldGoToHome')
+data.setCell(3, 2, 'tests.LoginTests')
+data.setCell(3, 3, 9902);
 data.setCell(4, 0, 4)
-data.setCell(4, 1, 'bottomNav_shouldSwitchTabs_andReturnHome')
-data.setCell(4, 2, 'tests.BottomNavTests')
-data.setCell(4, 3, 2041);
+data.setCell(4, 1, 'nearbyattraction_shouldOpen_andBackToHome')
+data.setCell(4, 2, 'tests.HomeTileNavigationTests')
+data.setCell(4, 3, 4057);
 data.setCell(5, 0, 5)
-data.setCell(5, 1, 'home_shouldShowMainSections')
-data.setCell(5, 2, 'tests.HomeSmokeTests')
-data.setCell(5, 3, 1559);
+data.setCell(5, 1, 'planJourney_shouldOpen_andBackToHome')
+data.setCell(5, 2, 'tests.HomeTileNavigationTests')
+data.setCell(5, 3, 4032);
 data.setCell(6, 0, 6)
-data.setCell(6, 1, 'home_shouldShowEmptyStates_whenNoData')
-data.setCell(6, 2, 'tests.HomeSmokeTests')
-data.setCell(6, 3, 149);
+data.setCell(6, 1, 'quickticket_shouldOpen_andBackToHome')
+data.setCell(6, 2, 'tests.HomeTileNavigationTests')
+data.setCell(6, 3, 4017);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'home_shouldShowMainSections')
+data.setCell(7, 2, 'tests.HomeSmokeTests')
+data.setCell(7, 3, 1291);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'home_shouldShowEmptyStates_whenNoData')
+data.setCell(8, 2, 'tests.HomeSmokeTests')
+data.setCell(8, 3, 165);
 window.suiteTableData['NMMT_Suite']= { tableData: data, tableDiv: 'times-div-NMMT_Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 32 seconds</span>
+              <span class="suite-total-time">Total running time: 2 minutes</span>
               <div id="times-div-NMMT_Suite">
               </div> <!-- times-div-NMMT_Suite -->
             </div> <!-- times-div -->
@@ -380,76 +422,119 @@ return data;
               </div> <!-- configuration-class before -->
               <div class="configuration-method before">
                 <span class="method-name">beforeEach</span>
-                <span class="method-start">7351 ms</span>
+                <span class="method-start">8760 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">validLogin_shouldGoToHome</span>
-                <span class="method-start">10165 ms</span>
+                <span class="method-start">10255 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">21973 ms</span>
+                <span class="method-start">20168 ms</span>
               </div> <!-- configuration-class after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">tests.HomeSmokeTests</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">25319 ms</span>
+                <span class="method-start">20635 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">home_shouldShowMainSections</span>
-                <span class="method-start">30059 ms</span>
+                <span class="method-start">28915 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">home_shouldShowEmptyStates_whenNoData</span>
-                <span class="method-start">31619 ms</span>
+                <span class="method-start">30206 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">31768 ms</span>
+                <span class="method-start">30371 ms</span>
               </div> <!-- configuration-class after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">tests.HomeTileNavigationTests</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">32646 ms</span>
+                <span class="method-start">30646 ms</span>
               </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">ensureLogin</span>
+                <span class="method-start">38027 ms</span>
+              </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">quickticket_shouldOpen_andBackToHome</span>
-                <span class="method-start">35943 ms</span>
+                <span class="method-start">38074 ms</span>
               </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">ensureLogin</span>
+                <span class="method-start">42092 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">planJourney_shouldOpen_andBackToHome</span>
+                <span class="method-start">42128 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">ensureLogin</span>
+                <span class="method-start">46161 ms</span>
+              </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">nearbyattraction_shouldOpen_andBackToHome</span>
-                <span class="method-start">39635 ms</span>
+                <span class="method-start">46201 ms</span>
               </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">ensureLogin</span>
+                <span class="method-start">50259 ms</span>
+              </div> <!-- configuration-method before -->
               <div class="test-method">
-                <img src="failed.png">
-                </img>
                 <span class="method-name">favoriteRoutes_viewAll_shouldOpen_andBackToHome</span>
-                <span class="method-start">46639 ms</span>
+                <span class="method-start">50292 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">53956 ms</span>
+                <span class="method-start">76412 ms</span>
               </div> <!-- configuration-class after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">tests.BottomNavTests</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">54489 ms</span>
+                <span class="method-start">76704 ms</span>
               </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">ensureLogin</span>
+                <span class="method-start">84048 ms</span>
+              </div> <!-- configuration-method before -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
                 <span class="method-name">bottomNav_shouldSwitchTabs_andReturnHome</span>
-                <span class="method-start">58150 ms</span>
+                <span class="method-start">104159 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">60623 ms</span>
+                <span class="method-start">134662 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.LogoutTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">134926 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">ensureLoggedIn</span>
+                <span class="method-start">142322 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">logout_shouldRedirectToLogin</span>
+                <span class="method-start">162450 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">205845 ms</span>
               </div> <!-- configuration-class after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
